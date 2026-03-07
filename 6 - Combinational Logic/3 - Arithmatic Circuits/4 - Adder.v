@@ -8,6 +8,11 @@ module top_module (
     FA FA2(x[1],y[1],cout[0],cout[1],sum[1]);
     FA FA3(x[2],y[2],cout[1],cout[2],sum[2]);
     FA FA4(x[3],y[3],cout[2],sum[4],sum[3]);
+
+    // Another solution:
+    // assign sum = x + y;
+    // Because sum has 4 bits: if x + y has a carry out, sum[4] will have that carry out
+
 endmodule
 
 module FA( 
