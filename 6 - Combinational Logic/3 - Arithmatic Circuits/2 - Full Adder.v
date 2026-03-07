@@ -4,4 +4,8 @@ module top_module(
     
 	assign cout = a&b | b&cin | a&cin;
 	assign sum  = a^b^cin;
+
+    // Another solution:
+    // assign {cout, sum} = a + b + cin;
+
 endmodule
