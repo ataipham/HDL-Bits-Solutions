@@ -20,6 +20,9 @@ module top_module(
     
       
     endgenerate
+
+    // Another solution:
+    // assign {cout, sum} = a + b + cin;
     
 endmodule
 
