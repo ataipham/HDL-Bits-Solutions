@@ -35,8 +35,7 @@ module D_FF (
     
     always@(posedge clk) begin
        q <= d;
-       
     end
+
     assign q_bar = ~q;
-    
 endmodule
